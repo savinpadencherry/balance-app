@@ -1,0 +1,161 @@
+/* Balance's public pages: the privacy policy and support page the App Store listing links to. */
+:root {
+  --paper: #f9efe7;
+  --card: #fffcf8;
+  --ink: #2a2522;
+  --soft: #6b625b;
+  --line: #e4d6c9;
+  --marker: #d4568f;
+  --green: #2f5d46;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    17px/1.6 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+
+header,
+main,
+footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 28px;
+}
+
+.brand {
+  color: var(--ink);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 18px;
+  color: var(--soft);
+  text-decoration: none;
+}
+
+nav a[aria-current='page'] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+main {
+  margin-top: 36px;
+  margin-bottom: 48px;
+  padding: 36px 40px 28px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+h1::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 5px;
+  margin-top: 10px;
+  background: var(--marker);
+  border-radius: 3px;
+}
+
+h2 {
+  margin: 34px 0 6px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 23px;
+}
+
+h3 {
+  margin: 22px 0 4px;
+  font-size: 17px;
+}
+
+.updated {
+  margin-top: 14px;
+  color: var(--soft);
+  font-size: 15px;
+}
+
+.summary {
+  margin: 24px 0 8px;
+  padding: 16px 20px;
+  background: #fbf3c9;
+  border-radius: 10px;
+}
+
+.summary p {
+  margin: 0;
+}
+
+a {
+  color: var(--green);
+}
+
+ul,
+ol {
+  padding-left: 22px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--soft);
+  font-weight: 600;
+}
+
+footer {
+  padding-bottom: 40px;
+  color: var(--soft);
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 26px 20px 18px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+}

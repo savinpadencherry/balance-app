@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support · Balance</title>
+    <meta
+      name="description"
+      content="Help with Balance: getting started, Sila, Jira, Miro and Figma."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">Balance</a>
+      <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Support</h1>
+      <p class="updated">Help with Balance for Mac</p>
+
+      <div class="summary">
+        <p>
+          Can't find your answer here?
+          <a href="https://github.com/savinpadencherry/balance-app/issues/new">Ask on GitHub</a>.
+          Say which version of Balance you have (Balance menu › About Balance) and what you did just
+          before the problem. Questions there are public, so leave out anything private, such as
+          keys or tokens.
+        </p>
+      </div>
+
+      <h2>Getting started</h2>
+      <ol>
+        <li>
+          Open Balance, type a name for your first notebook, such as the product you work on, and
+          press <strong>Start the notebook</strong>.
+        </li>
+        <li>
+          The notebook opens on its <strong>Journey</strong>: Vision, Business model and Product
+          Goal, through Discover, Backlog, Prototype and Sprint, to Learn. Each stop says how far
+          along it is, and the yellow bar names the next step.
+        </li>
+        <li>Open any stop and start writing. Balance saves as you go.</li>
+      </ol>
+
+      <h2>Sila, the AI assistant</h2>
+      <p>
+        Sila drafts, checks and suggests; nothing she writes is kept until you take it. She needs an
+        AI key from a provider you choose: Anthropic (Claude), OpenAI, Google (Gemini), DeepSeek,
+        Z.ai (GLM), or a model running on your own Mac.
+      </p>
+      <ol>
+        <li>Press the sparkle button at the top right (<strong>AI settings</strong>).</li>
+        <li>Choose a provider and paste your key. It's kept in your Mac's Keychain.</li>
+        <li>
+          Set your spending limits. Each request shows its cost, and Balance stops at your limits.
+        </li>
+      </ol>
+      <p>
+        Everything apart from Sila works without a key. If Sila doesn't answer, check that your key
+        is still valid with your provider, and that you haven't reached a spending limit.
+      </p>
+
+      <h2>Jira</h2>
+      <p>On the <strong>Backlog</strong> page, press <strong>Connect Jira</strong> and give:</p>
+      <ul>
+        <li>your Jira site, like <code>your-team.atlassian.net</code>;</li>
+        <li>the email you sign in to Jira with;</li>
+        <li>
+          an API token, made at
+          <a href="https://id.atlassian.com/manage-profile/security/api-tokens"
+            >id.atlassian.com › Security › API tokens</a
+          >.
+        </li>
+      </ul>
+      <p>
+        Then pick the Jira project for each notebook, and push an item, the backlog or a sprint. If
+        a push fails, check the site address and make a new token if the old one expired.
+      </p>
+
+      <h2>Miro</h2>
+      <p>
+        Wherever Balance offers <strong>Push to Miro</strong>, such as a notebook's
+        <strong>Business model</strong> page, press <strong>Connect Miro</strong>. Balance shows the
+        steps to make a Miro token: you make a small app in Miro's developer settings, install it on
+        your team, and paste the token it gives you. A token belongs to one Miro team. Balance then
+        draws on the board you pick and never reads it back.
+      </p>
+
+      <h2>Export for Figma</h2>
+      <p>
+        On a notebook's <strong>Design</strong> page, press <strong>Export for Figma</strong> under
+        the board and choose a folder. Balance writes each screen as an HTML file, with a list of
+        the screens, into a new folder there. Bring them into Figma with a tool that imports HTML.
+        Not every Figma plan has one, and writing to Figma needs a paid seat with edit access.
+      </p>
+
+      <h2>Your data</h2>
+      <p>
+        Your notebooks are kept in an encrypted database on your Mac, in
+        <code>~/Library/Containers/app.balance.desktop</code>. Time Machine backs it up with the
+        rest of your Mac. Balance has no account and no cloud sync, so notebooks don't move between
+        Macs. Push work to Jira or Miro to share it with your team. The
+        <a href="privacy.html">privacy policy</a> says exactly what leaves your Mac and when.
+      </p>
+
+      <h2>Common questions</h2>
+      <h3>Does Balance cost anything to use with AI?</h3>
+      <p>
+        Your AI provider bills you for Sila's requests on your own account. Balance shows each
+        request's cost and stops at your spending limits.
+      </p>
+      <h3>Can my team share one notebook?</h3>
+      <p>Not yet. Each Mac keeps its own notebooks. Share the work through Jira and Miro.</p>
+      <h3>How do I remove everything?</h3>
+      <p>
+        Quit Balance, delete <code>~/Library/Containers/app.balance.desktop</code>, and delete the
+        items named <code>app.balance.desktop</code> in Keychain Access.
+      </p>
+    </main>
+
+    <footer>Balance · <a href="privacy.html">Privacy policy</a></footer>
+  </body>
+</html>
