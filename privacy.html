@@ -6,7 +6,7 @@
     <title>Privacy policy · Balance</title>
     <meta
       name="description"
-      content="How Balance handles your data: it stays on your Mac unless you send it."
+      content="How Balance handles your data: it stays on your computer unless you send it."
     />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -26,22 +26,22 @@
       <div class="summary">
         <p>
           <strong>In short:</strong> Balance has no account, no analytics and no server of its own.
-          Your notebooks stay on your Mac. Something leaves your Mac only when you ask for it: when
+          Your notebooks stay on your computer. Something leaves it only when you ask for it: when
           you ask Sila, Balance's AI assistant, for help, it goes to the AI provider you chose with
           your own key, and when you push work to Jira or Miro, it goes there with your own token.
           We, the developer of Balance, never receive any of it.
         </p>
       </div>
 
-      <h2>What Balance keeps on your Mac</h2>
+      <h2>What Balance keeps on your computer</h2>
       <p>
-        Everything you write in Balance stays on your Mac: notebooks, visions, goals, discovery
+        Everything you write in Balance stays on your computer: notebooks, visions, goals, discovery
         maps, backlog items, sprints, designs and documents. It is stored in an encrypted database
-        inside Balance's own folder. The key that unlocks that database is kept in your Mac's
-        Keychain.
+        inside Balance's own folder. The key that unlocks that database is kept in your system's
+        secure store: the Keychain on a Mac, Credential Manager on Windows.
       </p>
       <p>
-        The AI key, Jira token and Miro token you add are also kept in your Mac's Keychain. Balance
+        The AI key, Jira token and Miro token you add are kept in the same secure store. Balance
         never shows them back to you in the app, and never sends them anywhere except to the service
         they belong to.
       </p>
@@ -53,17 +53,17 @@
         could reach.
       </p>
 
-      <h2>When something leaves your Mac</h2>
+      <h2>When something leaves your computer</h2>
       <p>Only when you ask for it, and only to the service you chose:</p>
 
       <h3>Sila, the AI assistant</h3>
       <p>
         Sila uses an AI model from a provider you pick and pay for yourself, such as Anthropic
         (Claude), OpenAI, Google (Gemini), DeepSeek or Z.ai (GLM), or a model running on your own
-        Mac. Balance calls the provider only when you press a button that asks Sila for something.
-        It then sends the provider your request and the parts of your notebook that Sila needs to
-        answer it, for example the backlog items you asked her to check. It goes straight from your
-        Mac to the provider, using your key.
+        computer. Balance calls the provider only when you press a button that asks Sila for
+        something. It then sends the provider your request and the parts of your notebook that Sila
+        needs to answer it, for example the backlog items you asked her to check. It goes straight
+        from your computer to the provider, using your key.
       </p>
       <p>
         What the provider does with it is set by your agreement with that provider and its own
@@ -87,21 +87,52 @@
 
       <h3>Export for Figma</h3>
       <p>
-        Exporting a design writes files into a folder you choose on your Mac. Nothing is sent to
-        Figma by Balance.
+        Exporting a design writes files into a folder you choose on your computer. Nothing is sent
+        to Figma by Balance.
       </p>
 
       <h3>Links</h3>
       <p>Links you open from Balance open in your web browser, under that browser's own policy.</p>
 
+      <h3>Only in Balance for Windows</h3>
+      <p>
+        Balance for Windows also has the features below. Balance from the Mac App Store doesn't.
+        Each one runs on your computer and starts only when you ask for it.
+      </p>
+      <ul>
+        <li>
+          <strong>Reading the web.</strong> When you ask Sila to read a page or look something up,
+          Balance opens that page from your computer, as a browser would, and gives what it finds to
+          your AI provider with your request.
+        </li>
+        <li>
+          <strong>Builds.</strong> When you approve a build, Sila works in the project folder you
+          chose, with a browser and a terminal on your computer. The sites it visits and the
+          commands it runs are the ones in the plan you approved, and you can stop it at any time.
+          Jira and Miro tools for builds are downloaded from npm, the public package registry, the
+          first time they run.
+        </li>
+        <li>
+          <strong>An AI key kept in AWS.</strong> If you choose to keep your AI key in AWS Secrets
+          Manager, Balance reads it with your own AWS sign-in on this computer.
+        </li>
+        <li>
+          <strong>The phone remote.</strong> If you turn it on, Balance serves a small page from
+          your computer so you can follow work and talk to Sila from your phone. Only devices that
+          open its private link, on your own network, can reach it. It is off until you turn it on.
+        </li>
+      </ul>
+
       <h2>Deleting your data</h2>
       <p>
         You can delete backlog items, documents and designs in Balance at any time. To remove
-        everything, quit Balance and delete the folder
+        everything on a Mac, quit Balance and delete the folder
         <code>~/Library/Containers/app.balance.desktop</code>, then delete the items named
-        <code>app.balance.desktop</code> in the Keychain Access app. We hold no copy, so there is
-        nothing to ask us to delete. To stop using a provider, remove its key or token in Balance,
-        and revoke it in that service's own settings.
+        <code>app.balance.desktop</code> in the Keychain Access app. On Windows, uninstall Balance,
+        which removes its folder, then delete the entries named <code>app.balance.desktop</code>
+        under Windows Credentials in Credential Manager. We hold no copy, so there is nothing to ask
+        us to delete. To stop using a provider, remove its key or token in Balance, and revoke it in
+        that service's own settings.
       </p>
 
       <h2>Children</h2>
